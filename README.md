@@ -1,6 +1,6 @@
 ## Welcome!
 
-I'm studying computer science at the UWaterloo. I like optimization, dsa, and building things.
+I'm studying computer science at UWaterloo. I like optimization, DSA, and building things.
 
 Currently developing fun projects.
 
